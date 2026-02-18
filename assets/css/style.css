@@ -1,0 +1,147 @@
+:root {
+    --prime-green: #39FF14;
+    --prime-blue: #007bff;
+    --prime-dark: #111111;
+    --prime-white: #ffffff;
+    --prime-gray: #f8f9fa;
+    --prime-text: #111111;
+    --prime-accent: #00d2ff;
+}
+
+body {
+    background-color: var(--prime-white);
+    color: var(--prime-text);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+.navbar {
+    background-color: var(--prime-white) !important;
+    border-bottom: 2px solid var(--prime-blue);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: var(--prime-text) !important;
+}
+
+.nav-link {
+    color: var(--prime-text) !important;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--prime-blue) !important;
+}
+
+.prime-card {
+    background: var(--prime-white);
+    border: 2px solid var(--prime-gray);
+    border-radius: 20px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.prime-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 123, 255, 0.15);
+    border-color: var(--prime-blue);
+}
+
+.btn-prime {
+    background: linear-gradient(45deg, var(--prime-blue), var(--prime-green));
+    border: none;
+    color: var(--prime-white);
+    font-weight: 900;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.btn-prime:hover {
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 255, 20, 0.3);
+    color: var(--prime-white);
+}
+
+.footer {
+    background-color: var(--prime-dark);
+    color: var(--prime-white);
+    border-top: 5px solid var(--prime-green);
+    padding: 60px 0;
+}
+
+.footer .text-muted {
+    color: #aaaaaa !important;
+}
+
+/* Custom Search Bar */
+.input-group .form-control {
+    border-radius: 50px 0 0 50px !important;
+    padding: 15px 25px;
+    background: var(--prime-gray) !important;
+    border: 2px solid var(--prime-gray);
+    color: var(--prime-text) !important;
+}
+
+.input-group .form-control:focus {
+    border-color: var(--prime-blue);
+    box-shadow: none;
+}
+
+.input-group .btn-prime {
+    border-radius: 0 50px 50px 0 !important;
+    padding: 0 35px;
+    font-weight: 800;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+/* Override existing dark classes for consistent light theme */
+.table-dark {
+    background-color: var(--prime-white) !important;
+    color: var(--prime-text) !important;
+}
+
+.table-dark th {
+    background-color: var(--prime-gray) !important;
+    color: var(--prime-text) !important;
+    border-color: #dee2e6 !important;
+}
+
+.table-dark td {
+    border-color: #f1f1f1 !important;
+}
+
+.bg-dark {
+    background-color: var(--prime-gray) !important;
+}
+
+.border-secondary {
+    border-color: #dee2e6 !important;
+}
+
+.text-white {
+    color: var(--prime-text) !important;
+}
